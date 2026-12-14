@@ -46,3 +46,8 @@ uv tool install git+https://github.com/AzarAI-TOP/goworkbro-mcp
 gwb ping && gwb todos
 pi mcp add goworkbro -- ~/.local/bin/gwb-mcp
 ```
+
+## 待办 / 想法
+
+没做的事、被外部条件卡住的想法都记在 [`docs/backlog.md`](docs/backlog.md)，每条带调研结论和
+「什么条件下再动手」。目前有一条：计时上灵动岛（等 HyperOS 打通 Android 官方 Live Updates）。

@@ -272,6 +272,9 @@ pushing a detail screen onto the hand-rolled nav stack in `ui/AppRoot.kt`. Data 
 - Conventional commits in English, `Co-Authored-By:` footer for AI-authored
   work (see the global instructions for the exact format).
 - Large changes may commit directly to main, but never push without being asked.
+- Unshipped ideas and features blocked by an outside party live in
+  `docs/backlog.md`, each with its research verdict and the condition that
+  unblocks it — check there before re-litigating a "can't we just…" idea.
 - **Version numbering** (surveyed 2026-10 from curl/OpenSSL/CPython/Signal/
   VS Code practices; see also CHANGELOG's SemVer note): the number is a
   compatibility promise to the user — for an app, the "API" is the user's
